@@ -2,6 +2,10 @@
 
 A competition robot designed to pick up and transport objects of different shapes. The prototype combined a mobile chassis, a three-degree-of-freedom arm, and a gripper with interchangeable support modules.
 
+<p align="center">
+  <img src="media/robot-overview.jpg" width="720" alt="Assembled mobile robot with manipulator and onboard trays" />
+</p>
+
 ## My contribution
 
 I led the team and independently designed the robot's mechanical system in SolidWorks, including the mecanum-wheel chassis, swing-arm suspension, and manipulator. I designed the gear-driven gripper and its interchangeable supports to accommodate differences in object shape and contact geometry.
@@ -15,3 +19,7 @@ I used 3D-printed prototypes to check fit and refine the design, taking into acc
 - **System integration.** Mechanical assembly and controls were brought together on the full robot for transport-task debugging.
 
 The project received a provincial second prize.
+
+<p align="center">
+  <img src="media/chassis.jpg" width="720" alt="Close-up of the mecanum-wheel chassis" />
+</p>
