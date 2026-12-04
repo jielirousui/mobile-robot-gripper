@@ -1,5 +1,8 @@
 # Mobile Robot for Multi-Shape Object Handling
 
+[![Release](https://img.shields.io/github/v/release/jielirousui/mobile-robot-gripper)](https://github.com/jielirousui/mobile-robot-gripper/releases/latest)
+[![Project files](https://github.com/jielirousui/mobile-robot-gripper/actions/workflows/project-files.yml/badge.svg)](https://github.com/jielirousui/mobile-robot-gripper/actions/workflows/project-files.yml)
+
 A competition robot designed to pick up and transport objects of different shapes. The prototype combined a mobile chassis, a three-degree-of-freedom arm, and a gripper with interchangeable support modules.
 
 <p align="center">
