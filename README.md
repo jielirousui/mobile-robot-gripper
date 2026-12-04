@@ -23,3 +23,8 @@ The project received a provincial second prize.
 <p align="center">
   <img src="media/chassis.jpg" width="720" alt="Close-up of the mecanum-wheel chassis" />
 </p>
+
+## Video and control project
+
+- [Original robot video](media/demo.mp4)
+- [Gongxun control project (ZIP)](control/Gongxun_Control.zip)
