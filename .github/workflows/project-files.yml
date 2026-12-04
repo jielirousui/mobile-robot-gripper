@@ -1,0 +1,15 @@
+name: Project files
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate project archive and media
+        run: |
+          python -m zipfile -t control/Gongxun_Control.zip
+          test -s media/demo.mp4
+          test -s media/chassis.jpg
+          test -s media/robot-overview.jpg

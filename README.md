@@ -28,3 +28,33 @@ The project received a provincial second prize.
 
 - [Original robot video](media/demo.mp4)
 - [Gongxun control project (ZIP)](control/Gongxun_Control.zip)
+
+## Quick start
+
+Clone the repository to browse the project locally.
+
+```sh
+git clone https://github.com/jielirousui/mobile-robot-gripper.git
+```
+
+Watch the [robot demonstration](https://github.com/jielirousui/mobile-robot-gripper/blob/main/media/demo.mp4) and download the [control project](control/Gongxun_Control.zip).
+
+## Installation and build
+
+1. Extract the control ZIP into a writable folder.
+2. Install Keil MDK-ARM and the STM32F4 device pack.
+3. Open `MDK-ARM/STM32F407VET6.uvprojx` within the extracted project and build it in µVision.
+
+The firmware targets an STM32F407VET6 and uses RT-Thread. The repository checks validate the archive and media files. A firmware build requires the Keil environment.
+
+## Configuration reference
+
+- The CubeMX `.ioc` file records the pin and peripheral configuration.
+- `thread_user.c` contains competition and subsystem debug modes.
+- The README and Chinese operation manual inside the archive describe the startup controls and telemetry.
+
+## Troubleshooting
+
+- **Target device missing in Keil:** Check that the STM32F4 device pack is installed and that the project is open from the extracted folder.
+- **GitHub cannot preview the archive:** Download the ZIP and extract it locally.
+- **Looking for mechanical CAD:** The photos show the prototype. The CAD package will be added separately.

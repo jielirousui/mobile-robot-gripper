@@ -1,0 +1,9 @@
+# Mobile Robot for Multi-Shape Object Handling
+
+> Competition mobile robot with a mecanum chassis, manipulator, and interchangeable gripper supports.
+
+## Project materials
+
+- [Project documentation](README.md): prototype overview, contribution, and firmware build steps.
+- [Control project](control/Gongxun_Control.zip): Keil/STM32F407 project snapshot.
+- [Demonstration](media/demo.mp4): robot video.
