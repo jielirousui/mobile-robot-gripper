@@ -9,6 +9,11 @@ A competition robot designed to pick up and transport objects of different shape
   <img src="media/robot-overview.jpg" width="720" alt="Assembled mobile robot with manipulator and onboard trays" />
 </p>
 
+## 交接指南 / Handoff
+
+第一次接手机器人，请先看[机械、电控和视觉交接指南](docs/交接指南.md)。里面有视觉板桌面启动、相机标定、STM32 串口接线和分段联调的步骤。
+
+
 ## My contribution
 
 I led the team and independently designed the robot's mechanical system in SolidWorks, including the mecanum-wheel chassis, swing-arm suspension, and manipulator. I designed the gear-driven gripper and its interchangeable supports to accommodate differences in object shape and contact geometry.
@@ -64,4 +69,4 @@ The firmware targets an STM32F407VET6 and uses RT-Thread. The repository checks 
 
 - **Target device missing in Keil:** Check that the STM32F4 device pack is installed and that the project is open from the extracted folder.
 - **GitHub cannot preview the archive:** Download the ZIP and extract it locally.
-- **Looking for mechanical CAD:** The photos show the prototype. The CAD package will be added separately.
+- **Looking for mechanical CAD:** See the [mechanical model index](mechanical/README.md).
