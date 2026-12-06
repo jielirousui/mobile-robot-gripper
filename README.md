@@ -27,6 +27,10 @@ The project received a provincial second prize.
   <img src="media/chassis.jpg" width="720" alt="Close-up of the mecanum-wheel chassis" />
 </p>
 
+## Mechanical models
+
+- [Mechanical CAD files and model index](mechanical/README.md)
+
 ## Video and control project
 
 - [Original robot video](media/demo.mp4)
